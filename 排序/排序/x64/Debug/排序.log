@@ -1,0 +1,3 @@
+﻿  Sort.c
+D:\gitee\code\data-structure\排序\排序\Sort.c(26,7): warning C4047: “初始化”:“int”与“int *”的间接级别不同
+  排序.vcxproj -> D:\gitee\code\data-structure\排序\x64\Debug\排序.exe

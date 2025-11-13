@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\gitee\\code\\data-structure\\2025-7-10\\\u4F5C\u4E1A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB78757-498E-40CD-99B7-FA6BEDCA1961}|\u4F5C\u4E1A\\\u4F5C\u4E1A.vcxproj|D:\\gitee\\code\\data-structure\\2025-7-10\\\u4F5C\u4E1A\\\u4F5C\u4E1A\\\u4F5C\u4E1A.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DB78757-498E-40CD-99B7-FA6BEDCA1961}|\u4F5C\u4E1A\\\u4F5C\u4E1A.vcxproj|solutionrelative:\u4F5C\u4E1A\\\u4F5C\u4E1A.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u4F5C\u4E1A.c",
+              "DocumentMoniker": "D:\\gitee\\code\\data-structure\\2025-7-10\\\u4F5C\u4E1A\\\u4F5C\u4E1A\\\u4F5C\u4E1A.c",
+              "RelativeDocumentMoniker": "\u4F5C\u4E1A\\\u4F5C\u4E1A.c",
+              "ToolTip": "D:\\gitee\\code\\data-structure\\2025-7-10\\\u4F5C\u4E1A\\\u4F5C\u4E1A\\\u4F5C\u4E1A.c*",
+              "RelativeToolTip": "\u4F5C\u4E1A\\\u4F5C\u4E1A.c*",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAYwBIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-07-12T02:56:00.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

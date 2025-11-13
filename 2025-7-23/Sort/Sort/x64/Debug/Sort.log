@@ -1,0 +1,12 @@
+﻿  Sort.c
+  test.c
+D:\gitee\code\data-structure\2025-7-23\Sort\Sort\Sort.c(93,5): error C2371: “_QuickSort”: 重定义；不同的基类型
+      D:\gitee\code\data-structure\2025-7-23\Sort\Sort\Sort.h(27,6):
+      参见“_QuickSort”的声明
+  
+D:\gitee\code\data-structure\2025-7-23\Sort\Sort\Sort.c(105,14): error C2059: 语法错误:“)”
+D:\gitee\code\data-structure\2025-7-23\Sort\Sort\Sort.c(115,6): error C2374: “keyi”: 重定义；多次初始化
+      D:\gitee\code\data-structure\2025-7-23\Sort\Sort\Sort.c(95,6):
+      参见“keyi”的声明
+  
+  正在生成代码...

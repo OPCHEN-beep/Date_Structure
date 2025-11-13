@@ -1,0 +1,5 @@
+﻿  Test.c
+D:\gitee\code\data-structure\二叉树\二叉树\Test.c(33,2): warning C4013: “HeapDestroy”未定义；假设外部返回 int
+D:\gitee\code\data-structure\二叉树\二叉树\Test.c(73,8): warning C4013: “time”未定义；假设外部返回 int
+D:\gitee\code\data-structure\二叉树\二叉树\Test.c(163): warning C4715: “BuyNode”: 不是所有的控件路径都返回值
+  二叉树.vcxproj -> D:\gitee\code\data-structure\二叉树\x64\Debug\二叉树.exe

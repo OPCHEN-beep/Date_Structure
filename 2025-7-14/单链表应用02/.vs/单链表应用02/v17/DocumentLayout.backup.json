@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\gitee\\code\\data-structure\\2025-7-14\\\u5355\u94FE\u8868\u5E94\u752802\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{495CF33D-81BD-4684-9A26-F034B3419B99}|\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.vcxproj|D:\\gitee\\code\\data-structure\\2025-7-14\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{495CF33D-81BD-4684-9A26-F034B3419B99}|\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.vcxproj|solutionrelative:\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u5355\u94FE\u8868\u5E94\u752802.c",
+              "DocumentMoniker": "D:\\gitee\\code\\data-structure\\2025-7-14\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c",
+              "RelativeDocumentMoniker": "\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c",
+              "ToolTip": "D:\\gitee\\code\\data-structure\\2025-7-14\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c",
+              "RelativeToolTip": "\u5355\u94FE\u8868\u5E94\u752802\\\u5355\u94FE\u8868\u5E94\u752802.c",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-07-16T06:32:30.727Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

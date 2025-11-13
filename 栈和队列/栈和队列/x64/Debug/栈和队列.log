@@ -1,0 +1,10 @@
+﻿  test.c
+  练习题.c
+D:\gitee\code\data-structure\栈和队列\栈和队列\练习题.c(140,6): warning C4013: “MyCircularQueueIsEmpty”未定义；假设外部返回 int
+  正在生成代码...
+D:\gitee\code\data-structure\栈和队列\栈和队列\练习题.c(135): warning C4715: “myCircularQueueEnQueue”: 不是所有的控件路径都返回值
+D:\gitee\code\data-structure\栈和队列\栈和队列\练习题.c(114): warning C4716: “myCircularQueueCreate”: 必须返回一个值
+练习题.obj : error LNK2019: 无法解析的外部符号 MyCircularQueueIsEmpty，函数 myCircularQueueRear 中引用了该符号
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+D:\gitee\code\data-structure\栈和队列\x64\Debug\栈和队列.exe : fatal error LNK1120: 2 个无法解析的外部命令
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(1134,5): error MSB6006: “link.exe”已退出，代码为 1120。

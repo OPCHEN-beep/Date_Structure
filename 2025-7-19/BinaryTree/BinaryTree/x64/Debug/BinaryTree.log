@@ -1,0 +1,6 @@
+﻿  Queue.c
+  test.c
+  Tree.c
+  正在生成代码...
+D:\gitee\code\data-structure\2025-7-19\BinaryTree\BinaryTree\Tree.c(86,48): warning C4047: “==”:“int”与“void *”的间接级别不同
+D:\gitee\code\data-structure\2025-7-19\BinaryTree\BinaryTree\Tree.c(190,2): error C2143: 语法错误: 缺少“;”(在“}”的前面)

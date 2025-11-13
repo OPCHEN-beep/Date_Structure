@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34018.315
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "2025-07-12_单链表OJ题_作业", "2025-07-12_单链表OJ题_作业\2025-07-12_单链表OJ题_作业.vcxproj", "{11F12C24-D15F-46C4-AD1C-0449F87031FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Debug|x64.ActiveCfg = Debug|x64
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Debug|x64.Build.0 = Debug|x64
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Debug|x86.ActiveCfg = Debug|Win32
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Debug|x86.Build.0 = Debug|Win32
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Release|x64.ActiveCfg = Release|x64
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Release|x64.Build.0 = Release|x64
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Release|x86.ActiveCfg = Release|Win32
+		{11F12C24-D15F-46C4-AD1C-0449F87031FE}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3DD9A72-B697-43B7-9C85-C1FD7086DA5D}
+	EndGlobalSection
+EndGlobal
